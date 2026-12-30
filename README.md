@@ -1,6 +1,7 @@
 # Credit card fraud detection
 
 How many payments would a fraud team need to review to find 86 fraudulent transactions? On the same random test set, a random forest flagged **115 payments** and logistic regression flagged **140**. Both missed 12 frauds. Three of those missed by the forest accounted for 92% of the value it missed.
+<img width="1536" height="1024" alt="Credit card fraud detection dashboard" src="https://github.com/user-attachments/assets/ce4b1132-c2c8-41ee-910b-c952eb76473b" />
 
 [View the report](Credit_Card_Fraud_Research_Paper.pdf) · [Open the executed notebook](Fraud_Detection.ipynb) · [Download the Word report](Credit_Card_Fraud_Research_Paper.docx)
 
