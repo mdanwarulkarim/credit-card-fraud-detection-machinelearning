@@ -1,0 +1,6 @@
+creditcard.csv
+data/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+plots/
